@@ -1,0 +1,71 @@
+1. Selection Sort:
+	Time Complexity: N2
+	Approach: Selection Sort Strategy
+	Alternate Name: Min-Sort
+	Use: Small data sorting
+2. Merge Sort:
+	Time Complexity: NlogN
+	Approach: Divide & Conquer
+	Alternate Name:
+	Use: Large Databases
+3. Quick Sort:
+	Time Complexity: N2 (worst), NlogN (average)
+	Approach: Divide & Conquer
+	Alternate Name: Partition Sort
+	Use: Data Visualization
+	Not stable for data with equal elements
+4. Topological Sort:
+	Time Complexity: V+E
+	Approach: Depth First Search
+	Alternate Name:
+	Use: Task Scheduling
+5.Knapsack Problem:
+	Time Complexity: NxW
+	Approach: Dynamic Programming
+	Alternate Name: 0/1 Knapsack(0 for items not chosen & 1 for chosen)
+
+Difference b/w DP & Divide & Conquer
+Subproblem Overlap: DP deals with overlapping subproblems; DC does not.
+Solution Storage: DP stores solutions explicitly (memorization or tabulation); DC combines solutions implicitly through recursion.
+Application: DP is suited for optimization problems with overlapping substructures; DC is effective for problems divisible into independent subproblems.
+
+6. Warshall's Algorithm
+	Time Complexity: V3
+	Approach: Dynamic Programming
+	To Find: Transitive Closure
+7. Floyd's Algorithm
+	Time Complexity: V3
+	Approach: DP
+	Alternate Name: Floyd-Warshall algorithm
+	Use: ind the shortest paths between all pairs of vertices in a weighted graph
+8.Prism's Algorithm
+	Time Complexity: ElogV
+	Approach: Greedy
+	Use: To find MST
+9.Kruskal's Algorithm
+	Time Complexity: ElogE
+	Approach: Greed
+	Use: To find MST
+10.Dijkstar's Algorithm
+	Time Complexity: (V+E)logV
+	Approach: Greedy
+	Alternate Name: To find shorted path between pair of vertices
+
+Prim's Algorithm: Finds the Minimum Spanning Tree (MST) of a graph starting from a specified vertex.
+Kruskal's Algorithm: Also finds the MST of a graph but works by selecting edges in order of increasing weight and avoiding cycles.
+Dijkstra's Algorithm: Finds the shortest path from a single source vertex to all other vertices in a graph with non-negative edge weights.
+
+
+What is greedy algorithm?
+it selects the best immediate solution without considering the consequences of this choice in future steps beyond the current decision point
+
+
+
+
+
+
+
+
+
+
+

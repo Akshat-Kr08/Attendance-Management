@@ -1,0 +1,16 @@
+create database attendance;
+
+use attendance;
+
+
+CREATE TABLE user(id int primary key, username varchar(25), name varchar(25), password varchar(25), prio int);
+
+CREATE TABLE class(id int primary key, name varchar(25));
+
+CREATE TABLE students(id int primary key, name varchar(25), class varchar(10));
+
+CREATE TABLE teachers(id int primary key, name varchar(25));
+
+CREATE TABLE attend(stid int, dt date, status varchar(15), class varchar(15));
+
+INSERT INTO user VALUES(1, 'admin', 'Admin', 'admin', 1);
